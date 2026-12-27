@@ -13,3 +13,5 @@ host-suffix, apple-cloudkit.com, 苹果服务
 host-suffix, cdn-apple.com, 苹果服务
 host-suffix, itunes.com, 苹果服务
 host-suffix, appstore.com, 苹果服务
+# v2 additions
+host-suffix, apple.news, 苹果服务

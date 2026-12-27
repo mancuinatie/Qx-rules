@@ -20,8 +20,8 @@ host-suffix, unityads.unity3d.com, reject
 host-suffix, vungle.com, reject
 host-suffix, ironsrc.com, reject
 # Chinese ad/analytics endpoints (exact hosts where the parent domain is shared)
-host, e.qq.com, reject
-host, gdt.qq.com, reject
+host-suffix, e.qq.com, reject
+host-suffix, gdt.qq.com, reject
 host, pos.baidu.com, reject
 host, cpro.baidu.com, reject
 host, hm.baidu.com, reject
@@ -29,3 +29,53 @@ host-suffix, tanx.com, reject
 host-suffix, umeng.com, reject
 host-suffix, growingio.com, reject
 host-suffix, sensorsdata.cn, reject
+# v2 additions: Chinese ad/analytics SDK endpoints
+host-suffix, mmstat.com, reject
+host-suffix, pangle.cn, reject
+host-suffix, csjplatform.com, reject
+host-suffix, gdtimg.com, reject
+host, ads.qq.com, reject
+host, mobads.baidu.com, reject
+host, eclick.baidu.com, reject
+host, union.baidu.com, reject
+host-suffix, zhugeio.com, reject
+host-suffix, talkingdata.com, reject
+host-suffix, miaozhen.com, reject
+# v2 additions: Mobile ad SDK vendors
+host-suffix, mintegral.com, reject
+host-suffix, inmobi.com, reject
+host-suffix, chartboost.com, reject
+host-suffix, adcolony.com, reject
+host-suffix, fyber.com, reject
+host-suffix, tapjoy.com, reject
+host-suffix, startapp.com, reject
+host-suffix, mobvista.com, reject
+host-suffix, digitalturbine.com, reject
+# v2 additions: Ad networks / measurement
+host-suffix, scorecardresearch.com, reject
+host-suffix, quantserve.com, reject
+host-suffix, moatads.com, reject
+host-suffix, adsrvr.org, reject
+host-suffix, pubmatic.com, reject
+host-suffix, openx.net, reject
+host-suffix, casalemedia.com, reject
+host-suffix, smartadserver.com, reject
+host-suffix, adform.net, reject
+host-suffix, teads.tv, reject
+host-suffix, bidswitch.net, reject
+# v2 additions: Analytics / tracking
+host-suffix, app-measurement.com, reject
+host-suffix, mixpanel.com, reject
+host-suffix, amplitude.com, reject
+host-suffix, segment.io, reject
+host-suffix, hotjar.com, reject
+host-suffix, fullstory.com, reject
+host-suffix, clarity.ms, reject
+# v2 additions: Social/platform ad endpoints (exact hosts, core domains untouched)
+host, bat.bing.com, reject
+host-suffix, ads.linkedin.com, reject
+host, analytics.tiktok.com, reject
+host, ads.twitter.com, reject
+host, analytics.twitter.com, reject
+host, ct.pinterest.com, reject
+host, tr.snapchat.com, reject
