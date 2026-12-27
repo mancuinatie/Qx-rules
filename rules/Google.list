@@ -1,0 +1,17 @@
+# Google.list - Google services
+# YouTube domains live in Streaming.list (referenced first); Gemini exact hosts live in AI.list.
+# Core suffixes per Google Workspace firewall/allowlist documentation.
+host-suffix, google.com, 谷歌服务
+host-suffix, googleapis.com, 谷歌服务
+host-suffix, gstatic.com, 谷歌服务
+host-suffix, googleusercontent.com, 谷歌服务
+host-suffix, googledrive.com, 谷歌服务
+host-suffix, gmail.com, 谷歌服务
+host-suffix, googlemail.com, 谷歌服务
+host-suffix, gvt1.com, 谷歌服务
+host-suffix, gvt2.com, 谷歌服务
+host-suffix, withgoogle.com, 谷歌服务
+host-suffix, recaptcha.net, 谷歌服务
+host-suffix, chromium.org, 谷歌服务
+host-suffix, google.dev, 谷歌服务
+host-suffix, google.com.hk, 谷歌服务

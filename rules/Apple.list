@@ -1,0 +1,15 @@
+# Apple.list - Apple services (direct-first policy group)
+# Apple publishes required hosts under apple.com / icloud.com in its enterprise-network
+# support article; vendor suffixes below cover App Store, iCloud, push, updates, maps.
+host-suffix, apple.com, 苹果服务
+host-suffix, apple.com.cn, 苹果服务
+host-suffix, icloud.com, 苹果服务
+host-suffix, icloud.com.cn, 苹果服务
+host-suffix, icloud-content.com, 苹果服务
+host-suffix, mzstatic.com, 苹果服务
+host-suffix, aaplimg.com, 苹果服务
+host-suffix, apple-dns.net, 苹果服务
+host-suffix, apple-cloudkit.com, 苹果服务
+host-suffix, cdn-apple.com, 苹果服务
+host-suffix, itunes.com, 苹果服务
+host-suffix, appstore.com, 苹果服务

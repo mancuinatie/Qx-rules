@@ -1,0 +1,19 @@
+# Streaming.list - YouTube + TikTok
+# Must be referenced BEFORE Google.list so YouTube is not swallowed by Google rules.
+# YouTube
+host-suffix, youtube.com, 流媒体
+host-suffix, youtu.be, 流媒体
+host-suffix, ytimg.com, 流媒体
+host-suffix, googlevideo.com, 流媒体
+host-suffix, youtube-nocookie.com, 流媒体
+host-suffix, ggpht.com, 流媒体
+host, youtubei.googleapis.com, 流媒体
+# TikTok
+host-suffix, tiktok.com, 流媒体
+host-suffix, tiktokcdn.com, 流媒体
+host-suffix, tiktokcdn-us.com, 流媒体
+host-suffix, tiktokv.com, 流媒体
+host-suffix, musical.ly, 流媒体
+host-suffix, muscdn.com, 流媒体
+host-suffix, byteoversea.com, 流媒体
+host-suffix, ibytedtos.com, 流媒体

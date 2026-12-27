@@ -1,0 +1,18 @@
+# AI.list - OpenAI/ChatGPT, Anthropic/Claude, Google Gemini
+# OpenAI core domains per OpenAI Help Center network recommendations.
+# Third-party dependencies (Intercom, Stripe, WorkOS, Sentry, SendGrid) intentionally omitted:
+# they are shared services and should not be forced into the AI group.
+host-suffix, openai.com, AI服务
+host-suffix, chatgpt.com, AI服务
+host-suffix, oaistatic.com, AI服务
+host-suffix, oaiusercontent.com, AI服务
+host-suffix, oaistatsig.com, AI服务
+host-suffix, openaimerge.com, AI服务
+# Anthropic / Claude
+host-suffix, claude.ai, AI服务
+host-suffix, anthropic.com, AI服务
+# Google Gemini: exact hosts, matched before Google.list (AI is referenced before Google).
+# Broader Google domains stay in Google.list.
+host, gemini.google.com, AI服务
+host, aistudio.google.com, AI服务
+host, generativelanguage.googleapis.com, AI服务

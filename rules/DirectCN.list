@@ -1,0 +1,48 @@
+# DirectCN.list - domestic apps, direct routing
+# WeChat / Tencent (also covers 金铲铲之战 game services under qq.com / gtimg.cn)
+host-suffix, weixin.qq.com, direct
+host-suffix, wx.qq.com, direct
+host-suffix, servicewechat.com, direct
+host-suffix, qpic.cn, direct
+host-suffix, qlogo.cn, direct
+host-suffix, qq.com, direct
+host-suffix, tencent.com, direct
+host-suffix, gtimg.cn, direct
+host-suffix, myqcloud.com, direct
+host-suffix, qcloud.com, direct
+# Douyin / ByteDance
+host-suffix, douyin.com, direct
+host-suffix, iesdouyin.com, direct
+host-suffix, douyincdn.com, direct
+host-suffix, snssdk.com, direct
+host-suffix, byteimg.com, direct
+host-suffix, bytecdn.cn, direct
+host-suffix, pstatp.com, direct
+host-suffix, toutiao.com, direct
+host-suffix, bytedance.com, direct
+host-suffix, amemv.com, direct
+host-suffix, ixigua.com, direct
+# Xiaohongshu
+host-suffix, xiaohongshu.com, direct
+host-suffix, xhscdn.com, direct
+host-suffix, xhslink.com, direct
+# Taobao / Tmall / Xianyu / Alibaba (payment domains stay direct, never MITM)
+host-suffix, taobao.com, direct
+host-suffix, tmall.com, direct
+host-suffix, alicdn.com, direct
+host-suffix, tbcdn.cn, direct
+host-suffix, taobaocdn.com, direct
+host-suffix, goofish.com, direct
+host-suffix, alipay.com, direct
+host-suffix, alibaba.com, direct
+host-suffix, aliyuncs.com, direct
+# JD
+host-suffix, jd.com, direct
+host-suffix, 360buyimg.com, direct
+host-suffix, jdcdn.com, direct
+# Meituan / Dianping
+host-suffix, meituan.com, direct
+host-suffix, meituan.net, direct
+host-suffix, dianping.com, direct
+host-suffix, dpfile.com, direct
+host-suffix, sankuai.com, direct

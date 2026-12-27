@@ -1,0 +1,27 @@
+# Social.list - Twitter/X + Telegram
+# Twitter / X
+host-suffix, twitter.com, 社交媒体
+host-suffix, x.com, 社交媒体
+host-suffix, twimg.com, 社交媒体
+host-suffix, t.co, 社交媒体
+# Telegram domains
+host-suffix, telegram.org, 社交媒体
+host-suffix, t.me, 社交媒体
+host-suffix, telegram.me, 社交媒体
+host-suffix, telesco.pe, 社交媒体
+host-suffix, telegra.ph, 社交媒体
+# Telegram official IP ranges: https://core.telegram.org/resources/cidr.txt (fetched 2026-12-27)
+ip-cidr, 91.108.56.0/22, 社交媒体
+ip-cidr, 91.108.4.0/22, 社交媒体
+ip-cidr, 91.108.8.0/22, 社交媒体
+ip-cidr, 91.108.16.0/22, 社交媒体
+ip-cidr, 91.108.12.0/22, 社交媒体
+ip-cidr, 149.154.160.0/20, 社交媒体
+ip-cidr, 91.105.192.0/23, 社交媒体
+ip-cidr, 91.108.20.0/22, 社交媒体
+ip-cidr, 185.76.151.0/24, 社交媒体
+ip6-cidr, 2001:b28:f23d::/48, 社交媒体
+ip6-cidr, 2001:b28:f23f::/48, 社交媒体
+ip6-cidr, 2001:67c:4e8::/48, 社交媒体
+ip6-cidr, 2001:b28:f23c::/48, 社交媒体
+ip6-cidr, 2a0a:f280::/32, 社交媒体

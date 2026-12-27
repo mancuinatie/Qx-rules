@@ -1,0 +1,31 @@
+# Reject.list - conservative ad/tracking domains only
+# Excludes payment, login, activation, push, and shared content CDN domains.
+# Splash-screen / mini-program ads that share core domains are NOT handled here (MITM rewrite layer).
+# Google ad serving
+host-suffix, doubleclick.net, reject
+host-suffix, googlesyndication.com, reject
+host-suffix, googleadservices.com, reject
+host-suffix, adservice.google.com, reject
+host-suffix, google-analytics.com, reject
+# Social / retail ad networks (whole vendor ad domains)
+host, connect.facebook.net, reject
+host-suffix, amazon-adsystem.com, reject
+host-suffix, criteo.com, reject
+host-suffix, criteo.net, reject
+host-suffix, taboola.com, reject
+host-suffix, outbrain.com, reject
+# Mobile ad SDK vendors
+host-suffix, applovin.com, reject
+host-suffix, unityads.unity3d.com, reject
+host-suffix, vungle.com, reject
+host-suffix, ironsrc.com, reject
+# Chinese ad/analytics endpoints (exact hosts where the parent domain is shared)
+host, e.qq.com, reject
+host, gdt.qq.com, reject
+host, pos.baidu.com, reject
+host, cpro.baidu.com, reject
+host, hm.baidu.com, reject
+host-suffix, tanx.com, reject
+host-suffix, umeng.com, reject
+host-suffix, growingio.com, reject
+host-suffix, sensorsdata.cn, reject
