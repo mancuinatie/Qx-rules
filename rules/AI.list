@@ -16,3 +16,6 @@ host-suffix, anthropic.com, AI服务
 host, gemini.google.com, AI服务
 host, aistudio.google.com, AI服务
 host, generativelanguage.googleapis.com, AI服务
+# 2026-12-29 daily check additions (Google DoH verified, Anthropic-owned)
+host-suffix, claude.com, AI服务
+host-suffix, claudeusercontent.com, AI服务

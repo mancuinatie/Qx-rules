@@ -79,3 +79,7 @@ host, ads.twitter.com, reject
 host, analytics.twitter.com, reject
 host, ct.pinterest.com, reject
 host, tr.snapchat.com, reject
+# 2026-12-29 daily check additions: ad-alliance SDK endpoints, exact hosts only
+# (Google DoH verified; parent domains untouched, no payment/login/push/shared CDN)
+host, api-access.pangolin-sdk-toutiao.com, reject
+host, open.e.kuaishou.com, reject

@@ -17,3 +17,5 @@ host-suffix, musical.ly, 流媒体
 host-suffix, muscdn.com, 流媒体
 host-suffix, byteoversea.com, 流媒体
 host-suffix, ibytedtos.com, 流媒体
+# 2026-12-29 daily check addition (Google DoH verified via p16-common-sign subdomain, TikTok-owned)
+host-suffix, tiktokcdn-eu.com, 流媒体
