@@ -34,7 +34,6 @@ host-suffix, mmstat.com, reject
 host-suffix, pangle.cn, reject
 host-suffix, csjplatform.com, reject
 host-suffix, gdtimg.com, reject
-host, ads.qq.com, reject
 host, mobads.baidu.com, reject
 host, eclick.baidu.com, reject
 host, union.baidu.com, reject
@@ -83,3 +82,9 @@ host, tr.snapchat.com, reject
 # (Google DoH verified; parent domains untouched, no payment/login/push/shared CDN)
 host, api-access.pangolin-sdk-toutiao.com, reject
 host, open.e.kuaishou.com, reject
+# 2027-01-01 daily check: Tencent ad-creative exact hosts (Google DoH verified apex+www;
+# CNAMEs land on Tencent CDN, parent gtimg.cn/qq.com stay direct, Reject is referenced first).
+# ads.qq.com removed same day: NXDOMAIN on Google DoH 2026-12-30, 12-31 and 2027-01-01.
+host, pgdt.gtimg.cn, reject
+host, pgdt.ugdtimg.com, reject
+host, wxsnsad.tc.qq.com, reject
